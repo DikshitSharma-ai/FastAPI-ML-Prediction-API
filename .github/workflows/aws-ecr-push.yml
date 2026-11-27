@@ -1,3 +1,5 @@
+# AWS ECR Automation
+
 name: AWS ECR Automation
 
 on:
