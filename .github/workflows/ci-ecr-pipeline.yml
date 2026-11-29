@@ -122,7 +122,7 @@ jobs:
       - name: Deploy to amazon ECS 
         uses: aws-actions/amazon-ecs-deploy-task-definition@v2 
         with: 
-          task-definition: ${{ stape.task-def.outputs.task-definition }}
+          task-definition: ${{ step.task-def.outputs.task-definition }}
           service: $ {{vars.ECS_SERVICE}}
           cluster: ${{ vars.ECS_CLUSTER }}
           wait-for-service-stability: true       
